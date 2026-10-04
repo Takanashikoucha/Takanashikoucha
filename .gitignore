@@ -3,3 +3,6 @@
 
 # Scratch / fetched reference data
 .data/
+
+# Local render scratch
+tmp/
