@@ -1,5 +1,5 @@
 <div align="center">
 
-![KouchaLab — system config & local AI stack](images/config.webp)
+![KouchaLab: hardware, local AI serving and GitHub stats](images/config.webp)
 
 </div>
